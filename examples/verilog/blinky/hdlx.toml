@@ -1,0 +1,19 @@
+[package]
+name = "blinky"
+version = "0.1.0"
+
+[[pins]]
+name = "i_clk"
+required = true
+defualt = ["clk_0", "gpio_0"]
+
+[[pins]]
+name = "o_led"
+required = true
+defualt = ["led_0", "gpio_1"]
+
+[[pins]]
+name = "i_arst"
+required = false
+active = "low"
+defualt = ["btn_0", "sw_0", "gpio_2"]
