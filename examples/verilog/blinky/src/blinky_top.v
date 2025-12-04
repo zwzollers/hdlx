@@ -10,8 +10,8 @@ module blinky #(
     reg [HDLX_clk_0__size-2:0] cnt = 0;
     reg r_led = 1'b0;
 
-    always @(posedge i_clk or negedge i_arst) begin
-        if (~i_arst) begin
+    always @(posedge i_clk or posedge i_arst) begin
+        if (i_arst) begin
             cnt = 0;
             r_led = 1'b0;
         end

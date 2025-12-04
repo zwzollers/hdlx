@@ -15,5 +15,5 @@ defualt = ["led_0", "gpio_1"]
 [[pins]]
 name = "i_arst"
 required = false
-active = "low"
+active = "high"
 defualt = ["btn_0", "sw_0", "gpio_2"]
