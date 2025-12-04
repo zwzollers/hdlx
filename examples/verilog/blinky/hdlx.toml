@@ -1,11 +1,11 @@
-[package]
 name = "blinky"
 version = "0.1.0"
+top = "blinky_top"
 
 [[pins]]
 name = "i_clk"
 required = true
-defualt = ["clk_0", "gpio_0"]
+defualt = ["clk_0"]
 
 [[pins]]
 name = "o_led"

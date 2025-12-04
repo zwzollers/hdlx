@@ -1,0 +1,120 @@
+name = "de1-soc"
+family = "CycloneV"
+device = "SE 5CSEMA5F31C6N"
+toolchains = ["quartus"]
+
+[pin.clk_0]
+pin = "AF14"
+speed = 50_000_000
+size = 26
+
+[pin.clk_1]
+pin = "AA16"
+speed = 50_000_000
+size = 26
+
+[pin.clk_2]
+pin = "Y26"
+speed = 50_000_000
+size = 26
+
+[pin.clk_3]
+pin = "K14"
+speed = 50_000_000
+size = 26
+
+[pin.sw_0]
+pin = "AB12"
+active = "high"
+
+[pin.sw_1]
+pin = "AC12"
+active = "high"
+
+[pin.sw_2]
+pin = "AF9"
+active = "high"
+
+[pin.sw_3]
+pin = "AF10"
+active = "high"
+
+[pin.sw_4]
+pin = "AD11"
+active = "high"
+
+[pin.sw_5]
+pin = "AD12"
+active = "high"
+
+[pin.sw_6]
+pin = "AE11"
+active = "high"
+
+[pin.sw_7]
+pin = "AC9"
+active = "high"
+
+[pin.sw_8]
+pin = "AD10"
+active = "high"
+
+[pin.sw_9]
+pin = "AE12"
+active = "high"
+
+[pin.btn_0]
+pin = "AA14"
+active = "low"
+
+[pin.btn_1]
+pin = "AA15"
+active = "low"
+
+[pin.btn_2]
+pin = "W15"
+active = "low"
+
+[pin.btn_3]
+pin = "Y16"
+active = "low"
+
+[pin.led_0]
+pin = "V16"
+active = "high"
+
+[pin.led_1]
+pin = "W16"
+active = "high"
+
+[pin.led_2]
+pin = "V17"
+active = "high"
+
+[pin.led_3]
+pin = "V18"
+active = "high"
+
+[pin.led_4]
+pin = "W17"
+active = "high"
+
+[pin.led_5]
+pin = "W19"
+active = "high"
+
+[pin.led_6]
+pin = "Y19"
+active = "high"
+
+[pin.led_7]
+pin = "W20"
+active = "high"
+
+[pin.led_8]
+pin = "W21"
+active = "high"
+
+[pin.led_9]
+pin = "Y21"
+active = "high"
